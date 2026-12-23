@@ -53,7 +53,7 @@ A local-first infinite canvas for handwriting, typed notes and PDF annotation. B
 
 **Data & Infrastructure:** Firebase, MongoDB, Oracle Server, IndexedDB, CRDTs, Docker, Git
 
-**AI:** Google Gemini, Genkit, MCP
+**AI:** Claude Code, Antigravity, Google Gemini, Genkit, MCP
 
 **Accessibility:** Braille and tactile interfaces, keyboard interaction, WCAG-focused UI
 
