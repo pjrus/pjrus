@@ -4,7 +4,7 @@
 
 **Computer Science student at Monash University building practical software across full-stack web, mobile and assistive technology.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-p--jain.dev-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://www.p-jain.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-p--jain.dev-111111?style=for-the-badge&logo=githubpages&logoColor=white)](https://www.p-jain.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paarangat-jain-6aa1321ba/)
 [![Email](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paarangatj@gmail.com)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/pjrus)
@@ -15,59 +15,45 @@
 
 ## About
 
-I build focused, usable products. My work falls into three threads: **local-first tools** that keep your data on your device, **AI-assisted apps** that help people learn from each other, and **assistive technology** designed with blind and low-vision users.
+I build focused, usable products. My work spans **full-stack web and mobile apps**, **AI-assisted tools** that help people learn from each other, **local-first software** that keeps data on your device, and **assistive technology** designed with blind and low-vision users.
 
-Every project below is also on [p-jain.dev](https://www.p-jain.dev), with live demos.
+Every project below is also featured on [p-jain.dev](https://www.p-jain.dev), with live demos.
 
-## Projects
+## Featured Projects
 
-### [Skilliton](https://github.com/pjrus/unihack-2026-final) · [Live](https://studio--studio-818276670-ce8c7.us-central1.hosted.app/)
+### [Skilliton](https://github.com/pjrus/unihack-2026-final) · [Live](https://skilliton.ai.studio)
 
-An AI-assisted peer skill exchange built at UniHack 2026. Students describe what they want to learn and teach, get matched with compatible partners, and organise sessions with Google Meet links and calendar downloads.
+A peer-to-peer skill exchange built at UniHack 2026. Students sign in with Google, share what they can teach and what they want to learn, and get matched with compatible partners. A Genkit and Gemini assistant suggests personalised matches and chats in real time.
 
-**Next.js · TypeScript · Firebase · Genkit · Gemini**
+**TypeScript · Firebase · Genkit · Gemini · Antigravity**
+
+### [Personal Portfolio Website](https://github.com/pjrus/p-jain-dev) · [Live](https://www.p-jain.dev)
+
+My personal portfolio website, built since 2025 to showcase shipped projects, experience and background in one fast, accessible place. Prerendered as a static site with light and dark themes, keyboard navigation, skip links, reduced-motion support, route-level SEO metadata and JSON-LD structured data, deployed to GitHub Pages.
+
+**React · TypeScript · TanStack Start · Vite · GitHub Pages**
 
 ### [Braille Keyboard Visualiser](https://github.com/pjrus/braille-keyboard-visualizer) · [Live](https://pjrus.github.io/braille-keyboard-visualizer/)
 
-A 3D interactive visualiser for exploring Hable-inspired Braille keyboard layouts, with Perkins-style chord typing, custom key mappings and configurable physical dimensions.
+A 3D interactive visualiser for exploring Hable-inspired Braille keyboard layouts in the browser. Switch between five layouts, tune key indent, incline angle and key diameter live, type with Perkins-style chords on clickable 3D dots, remap shortcuts and save PNG screenshots from preset camera angles.
 
-**Next.js · React · TypeScript · Three.js · WebGL**
+**React · TypeScript · Three.js · WebGL**
 
 ### [Inkboard](https://github.com/pjrus/inkboard) · [Live](https://pjrus.github.io/inkboard/)
 
-A local-first infinite canvas for handwriting, typed notes and PDF annotation. Everything is stored in the browser, with CRDT-based state so edits stay consistent.
+A local-first infinite canvas for handwriting, typed notes and PDF annotation. Boards live in IndexedDB on a Yjs CRDT model so edits merge cleanly on-device. Includes a built-in MCP server so AI assistants can read, preview and export boards, plus an opt-in loopback bridge for live, reversible edits.
 
-**TypeScript · Vite · IndexedDB · CRDT**
-
-### [Ressie](https://github.com/pjrus/ressie) · [Live](https://pjrus.github.io/ressie/)
-
-A local-first résumé builder that turns structured form data into polished LaTeX, rendered in the browser with a live preview and multiple templates. No raw LaTeX editing required.
-
-**React · Vite · JavaScript · LaTeX**
-
-### [Trackie](https://github.com/pjrus/trackie) · [Live](https://pjrus.github.io/trackie/kanban/)
-
-A private, local-first workspace for tracking job applications from first save through to offer. Kanban and table views, drag-and-drop, and CSV, JSON and ICS import/export, with no account or database.
-
-**Next.js · React · TypeScript · dnd-kit**
-
-### [Portfolio](https://github.com/pjrus/p-jain-dev) · [Live](https://www.p-jain.dev)
-
-A responsive, fully prerendered personal site showcasing shipped software, accessibility work and experience across web, mobile and hardware.
-
-**SvelteKit · JavaScript · CSS**
+**TypeScript · Vite · IndexedDB · CRDT · MCP**
 
 ## Tech I Use
 
-**Languages:** TypeScript, JavaScript, Python, HTML, CSS
+**Languages:** TypeScript, JavaScript, Python, R, SQL, HTML, CSS
 
-**Frontend:** React, Next.js, SvelteKit, Vite, Three.js
+**Frameworks & Libraries:** React / React Native, TanStack Start, Vite, Expo, Three.js
 
-**Mobile:** React Native, Expo
+**Data & Infrastructure:** Firebase, MongoDB, Oracle Server, IndexedDB, CRDTs, Docker, Git
 
-**Data & backend:** Firebase, IndexedDB, CRDTs, Node.js
-
-**AI:** Google Gemini, Genkit
+**AI:** Google Gemini, Genkit, MCP
 
 **Accessibility:** Braille and tactile interfaces, keyboard interaction, WCAG-focused UI
 
